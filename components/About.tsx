@@ -30,11 +30,11 @@ const highlights: { icon: ReactNode; title: string; desc: string }[] = [
 export default function About() {
   return (
     <section id="about" className="relative overflow-hidden py-24 lg:py-32">
-      {/* Background accent */}
+      
       <div className="pointer-events-none absolute -left-40 top-1/2 h-96 w-96 -translate-y-1/2 rounded-full bg-violet-600/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-6 lg:px-12">
-        {/* Heading */}
+        
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
