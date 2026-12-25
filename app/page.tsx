@@ -7,28 +7,39 @@ import Skills from '@/components/Skills'
 import WorkProcess from '@/components/WorkProcess'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
+import { SITE } from '@/lib/portfolio'
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#09090B] text-white">
+    <div className="min-h-screen bg-[#09090b] text-[#f5f3f7]">
       <Navbar />
 
-      <Hero />
+      <main id="main-content">
+        <Hero />
 
-      {/* Scroll-to-explore strip */}
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 border-t border-white/10 px-6 py-7 text-center text-[10px] tracking-[0.2em] text-zinc-600 lg:px-12">
-        <span>BASED IN NIGERIA</span>
-        <span>WEB DEVELOPMENT · WEB DESIGN</span>
-        <span>SCROLL TO EXPLORE ↓</span>
-      </div>
+        {/* Subtle editorial divider strip */}
+        <div className="border-y border-white/8 bg-white/[0.015]">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4 text-[11px] font-medium uppercase tracking-[0.22em] text-zinc-400 lg:px-12">
+            <span>Based in {SITE.location}</span>
+            <span className="text-zinc-300">Web Design · Web Development</span>
+            <a
+              href="#about"
+              className="transition-colors hover:text-violet-300"
+            >
+              Scroll to explore ↓
+            </a>
+          </div>
+        </div>
 
-      <About />
-      <Services />
-      <Projects />
-      <Skills />
-      <WorkProcess />
-      <Contact />
+        <About />
+        <Services />
+        <Projects />
+        <Skills />
+        <WorkProcess />
+        <Contact />
+      </main>
+
       <Footer />
-    </main>
+    </div>
   )
 }
